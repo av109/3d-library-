@@ -1,0 +1,18 @@
+node_modules/
+.next/
+*.tsbuildinfo
+public/nvc/
+public/pdf.worker.min.mjs
+# Local configuration and development tools
+.env*
+!.env.example
+next-env.d.ts
+.agents/
+skills-lock.json
+*.log
+
+# Personal books and local preview output
+*.epub
+*.pdf
+/*.png
+/*.jpg
