@@ -1,6 +1,8 @@
 # Bookweb
 
-A Next.js and Three.js bookshelf with local PDF and EPUB imports, animated page turns, highlights and bookmarks.
+Bookweb puts the PDFs and EPUBs on your computer onto a 3D shelf. Pick up a book, turn the pages and leave a bookmark for your next visit.
+
+To follow a book through the app, start with `app/importer.ts` and `app/library.ts`. The reading annotations live in `app/notes.ts`. Keep using the same browser profile and port so you can find your shelf again.
 
 ## Run locally
 
